@@ -125,13 +125,18 @@ def zarf(veri, sr):
     return "".join(str(int(round(x * 9))) for x in v)
 
 
+def kucuk(s):
+    """Uzunluğu değiştirmeyen küçültme: "İ".lower() iki karakter verir ve sonraki konumları kaydırır."""
+    return s.replace("İ", "i").lower()
+
+
 def eslestir(kelimeler, okunan, esler, gorunen_uzunluk):
     """Her kelime sınırını görünen metindeki karakter aralığına bağlar: [baş_ms, son_ms, kar_baş, kar_son]."""
     sonuc = []
     imlec = 0
-    alt = okunan.lower()
+    alt = kucuk(okunan)
     for bas, sure, yazi in kelimeler:
-        k = alt.find(yazi.lower(), imlec)
+        k = alt.find(kucuk(yazi), imlec)
         if k < 0:
             continue
         imlec = k + len(yazi)

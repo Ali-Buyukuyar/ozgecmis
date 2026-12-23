@@ -37,12 +37,11 @@ Bütün bilgiler sitedeki metinlerden alındı; yeni bilgi eklenmedi. Bilgi taş
 
 ### Profil
 
-- `profil-1` · 7.1 sn  
-  **Görünen:** Ham veriyi yöneticilerin her gün açtığı raporlara, tekrar eden işleri kendiliğinden çalışan sistemlere dönüştürüyorum.  
+- `profil-1` · 8.8 sn  
+  **Görünen:** Üretim nerede tıkanıyor, maliyet nerede artıyor, alınan karar uygulandı mı? İşim bu üç soruya veriyle cevap vermek.  
 
 - `profil-2` · 8.0 sn  
-  **Görünen:** Excel VBA ve SQL ile başladım; bugün Python, React ve .NET ile web, masaüstü ve mobil uygulamalar kuruyorum.  
-  **Okunan:** Excel vi bi ey ve es kü el ile başladım; bugün paytın, riekt ve dot net ile web, masaüstü ve mobil uygulamalar kuruyorum.  
+  **Görünen:** Dar boğazları tespit ediyor, yönetimin kararlarını analizlerle destekliyorum; gereken raporu ve programı da kendim geliştiriyorum.  
 
 
 ### Deneyim
@@ -209,9 +208,8 @@ Bütün bilgiler sitedeki metinlerden alındı; yeni bilgi eklenmedi. Bilgi taş
 - `c-is-1` · 5.9 sn  
   **Görünen:** FİMAK Makina'da stratejik iş geliştirme uzmanıyım; yönetimin kararlarını veriyle destekliyorum.  
 
-- `c-is-2` · 7.6 sn  
-  **Görünen:** Üretim, depo, B2B satış ve maliyet verisinden yönetimin her gün kullandığı rapor ve analiz ekranlarını geliştiriyorum.  
-  **Okunan:** Üretim, depo, bi tu bi satış ve maliyet verisinden yönetimin her gün kullandığı rapor ve analiz ekranlarını geliştiriyorum.  
+- `c-is-2` · 8.2 sn  
+  **Görünen:** Süreçlerdeki dar boğazları tespit ediyorum; üretim, depo, satış ve maliyet verisinden yönetimin kullandığı analizleri hazırlıyorum.  
 
 
 ### Soru: "Şu an neyle uğraşıyorsun?"
