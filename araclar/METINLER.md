@@ -31,8 +31,8 @@ Bütün bilgiler sitedeki metinlerden alındı; yeni bilgi eklenmedi. Bilgi taş
 - `yil-1` · 7.8 sn  
   **Görünen:** Sanayide 5 yılı aşkın deneyimim var. 43 sistem geliştirdim; 34'ü yalnız 2026'da.  
 
-- `yil-2` · 6.8 sn  
-  **Görünen:** Empero'daki hurda analizinin ardından kurulan karantina alanıyla hurdanın yaklaşık %30'u geri kazanıldı.  
+- `yil-2` · 6.2 sn  
+  **Görünen:** Hurda analizimin ardından kurulan karantina alanıyla hurdanın yaklaşık %30'u geri kazanıldı.  
 
 
 ### Profil

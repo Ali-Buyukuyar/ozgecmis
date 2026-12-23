@@ -11,7 +11,7 @@ window.METINLER = {
     { "id": "acilis-1", "yer": "Giriş", "metin": "Merhaba, ben Ali. Bu sayfada seni ben gezdireceğim.", "ifade": "mutlu" },
     { "id": "acilis-2", "yer": "Giriş", "metin": "Konya'da, FİMAK Makina'da stratejik iş geliştirme uzmanı olarak çalışıyorum." },
     { "id": "yil-1", "yer": "Yıllara göre projeler", "metin": "Sanayide 5 yılı aşkın deneyimim var. 43 sistem geliştirdim; 34'ü yalnız 2026'da." },
-    { "id": "yil-2", "yer": "Yıllara göre projeler", "metin": "Empero'daki hurda analizinin ardından kurulan karantina alanıyla hurdanın yaklaşık %30'u geri kazanıldı." },
+    { "id": "yil-2", "yer": "Yıllara göre projeler", "metin": "Hurda analizimin ardından kurulan karantina alanıyla hurdanın yaklaşık %30'u geri kazanıldı." },
     { "id": "profil-1", "yer": "Profil", "metin": "Ham veriyi yöneticilerin her gün açtığı raporlara, tekrar eden işleri kendiliğinden çalışan sistemlere dönüştürüyorum." },
     { "id": "profil-2", "yer": "Profil", "metin": "Excel VBA ve SQL ile başladım; bugün Python, React ve .NET ile web, masaüstü ve mobil uygulamalar kuruyorum." },
     { "id": "deneyim-1", "yer": "Deneyim", "metin": "2018'de muhasebede başladım; üretim planlama, kalite kontrol ve raporlamadan geçerek bugüne geldim." },
